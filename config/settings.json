@@ -1,0 +1,10 @@
+{
+  "app_title": "Online Examination Portal",
+  "port": 8080,
+  "default_questions": 10,
+  "options_per_question": 4,
+  "default_marks": 1,
+  "default_duration": 10,
+  "default_pass_percentage": 40,
+  "show_answer_review": true
+}

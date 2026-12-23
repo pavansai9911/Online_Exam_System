@@ -1,0 +1,57 @@
+[
+  {
+    "roll_number": "18U41A0201",
+    "student_name": "pavan",
+    "exam_id": "EXAM-E4F403F1",
+    "exam_name": "Python Programming – Basic Assessment",
+    "paper": [
+      {
+        "text": "Which of the following is the correct way to declare a variable in Python?",
+        "options": [
+          "x = 10",
+          "var x = 10",
+          "int x = 10",
+          "declare x = 10"
+        ],
+        "correct": "x = 10",
+        "id": "0"
+      },
+      {
+        "text": "Which loop is used to execute a block of code repeatedly while a condition is true?",
+        "options": [
+          "while loop",
+          "switch statement",
+          "for loop",
+          "if statement"
+        ],
+        "correct": "while loop",
+        "id": "1"
+      },
+      {
+        "text": "Which data structure in Python is immutable?",
+        "options": [
+          "List",
+          "Dictionary",
+          "Tuple",
+          "Set"
+        ],
+        "correct": "Tuple",
+        "id": "2"
+      }
+    ],
+    "answers": {
+      "0": "x = 10",
+      "1": "while loop",
+      "2": "Set"
+    },
+    "total_questions": 3,
+    "correct_answers": 2,
+    "wrong_answers": 1,
+    "unanswered": 0,
+    "marks": 2,
+    "maximum_marks": 3,
+    "percentage": 66.67,
+    "status": "Pass",
+    "submitted_at": "2026-12-23 13:59:12"
+  }
+]

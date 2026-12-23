@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Python Programming – Basic Assessment",
+    "code": "PYTHON101",
+    "description": "This examination evaluates fundamental Python programming knowledge, including variables, data types, operators, conditional statements, loops, functions, lists, tuples, dictionaries, and basic programming concepts.",
+    "duration": 10,
+    "question_count": 3,
+    "marks_per_question": 1,
+    "pass_percentage": 40,
+    "active": true,
+    "questions": [
+      {
+        "text": "Which of the following is the correct way to declare a variable in Python?",
+        "options": [
+          "declare x = 10",
+          "int x = 10",
+          "x = 10",
+          "var x = 10"
+        ],
+        "correct": "x = 10"
+      },
+      {
+        "text": "Which loop is used to execute a block of code repeatedly while a condition is true?",
+        "options": [
+          "for loop",
+          "if statement",
+          "while loop",
+          "switch statement"
+        ],
+        "correct": "while loop"
+      },
+      {
+        "text": "Which data structure in Python is immutable?",
+        "options": [
+          "List",
+          "Dictionary",
+          "Tuple",
+          "Set"
+        ],
+        "correct": "Tuple"
+      }
+    ],
+    "exam_id": "EXAM-E4F403F1"
+  }
+]

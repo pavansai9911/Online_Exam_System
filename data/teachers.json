@@ -1,0 +1,9 @@
+[
+  {
+    "username": "admin",
+    "salt": "effd94a559f9fe00f5ed1c7cb4dd4290",
+    "password_hash": "f5df2582dab6a248a018e2878c2cacbb44dface340dec3d65780ba6cb6e2beee",
+    "must_change": false,
+    "created_at": "2026-12-23 13:47:40"
+  }
+]
